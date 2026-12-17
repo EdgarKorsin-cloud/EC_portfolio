@@ -4,8 +4,8 @@
 		<title>Edgar Korsin</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="../static/css/main.css" />
-		<noscript><link rel="stylesheet" href="../static/css/noscript.css" /></noscript>
+		<link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}" />
+		<noscript><link rel="stylesheet" href="{{ url_for('static', filename='css/noscript.css') }}" /></noscript>
 	</head>
 	<body class="is-preload">
 
@@ -47,7 +47,7 @@
 							<section id="one" class="tiles">
 								<article>
 									<span class="image">
-										<img src="../static/images/blog.jpg" alt="Screesnhot of a blog site with a
+										<img src="{{ url_for('static', filename='images/blog.jpg') }}" alt="Screesnhot of a blog site with a
 										left sidebar with general info and posts on the right" />
 									</span>
 									<header class="major">
@@ -57,7 +57,7 @@
 								</article>
 								<article>
 									<span class="image">
-										<img src="../static/images/bt_tracker.jpg" alt="A calculator for Battletech Classic and ref Tables" />
+										<img src="{{ url_for('static', filename='images/bt_tracker.jpg') }}" alt="A calculator for Battletech Classic and ref Tables" />
 									</span>
 									<header class="major">
 										<h3><a href="https://github.com/EdgarKorsin-cloud/battletech_tracker" class="link">Battletech Assistant</a></h3>
@@ -67,7 +67,7 @@
 								</article>
 								<article>
 									<span class="image">
-										<img src="../static/images/home_garden.jpg" alt="" />
+										<img src="{{ url_for('static', filename='images/home_garden.jpg') }}" alt="" />
 									</span>
 									<header class="major">
 										<h3><a href="https://github.com/EdgarKorsin-cloud/hongos_ostra" class="link">Home Garden</a></h3>
@@ -76,7 +76,7 @@
 								</article>
 								<article>
 									<span class="image">
-										<img src="../static/images/meal_helper.jpg" alt="" />
+										<img src="{{ url_for('static', filename='images/meal_helper.jpg') }}" alt="" />
 									</span>
 									<header class="major">
 										<h3><a href="https://github.com/EdgarKorsin-cloud/Meal-prepper" class="link">Meal Prepper</a></h3>
@@ -85,7 +85,7 @@
 								</article>
 								<article>
 									<span class="image">
-										<img src="../static/images/bienes_raices.jpg" alt="" />
+										<img src="{{ url_for('static', filename='images/bienes_raices.jpg') }}" alt="" />
 									</span>
 									<header class="major">
 										<h3><a href="https://github.com/EdgarKorsin-cloud/Arkuma" class="link">Arkuma Odyssey </a></h3>
@@ -94,7 +94,7 @@
 								</article>
 								<article>
 									<span class="image">
-										<img src="../static/images/github.jpg" alt="" />
+										<img src="{{ url_for('static', filename='images/github.jpg') }}" alt="" />
 									</span>
 									<header class="major">
 										<h3><a href="https://github.com/EdgarKorsin-cloud?tab=repositories" class="link">GitHub Repository of (public)projects</a></h3>
@@ -130,13 +130,13 @@
 			</div>
 
 		<!-- Scripts -->
-			<script src="../static/js/jquery.min.js"></script>
-			<script src="../static/js/jquery.scrolly.min.js"></script>
-			<script src="../static/js/jquery.scrollex.min.js"></script>
-			<script src="../static/js/browser.min.js"></script>
-			<script src="../static/js/breakpoints.min.js"></script>
-			<script src="../static/js/util.js"></script>
-			<script src="../static/js/main.js"></script>
+			<script src="{{ url_for('static', filename='js/jquery.min.js') }}"></script>
+			<script src="{{ url_for('static', filename='js/jquery.scrolly.min.js') }}"></script>
+			<script src="{{ url_for('static', filename='js/jquery.scrollex.min.js') }}"></script>
+			<script src="{{ url_for('static', filename='js/browser.min.js') }}"></script>
+			<script src="{{ url_for('static', filename='js/breakpoints.min.js') }}"></script>
+			<script src="{{ url_for('static', filename='js/util.js') }}"></script>
+			<script src="{{ url_for('static', filename='js/main.js') }}"></script>
 
 	</body>
 </html>
