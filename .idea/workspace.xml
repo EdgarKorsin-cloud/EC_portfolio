@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fcb2a331-1e19-4d84-a5b4-147671fbd5e1" name="Changes" comment="removed menu option while they do not redirect">
+    <list default="true" id="fcb2a331-1e19-4d84-a5b4-147671fbd5e1" name="Changes" comment="removed contact form while investigating bug">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/html5up-forty.zip" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,63 +27,67 @@
     &quot;accountId&quot;: &quot;14f39a96-5d3f-4d7b-9b24-edc0bbdcd233&quot;
   }
 }</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0153713416472185" />
-      <entry key="MS500" value="1.6852160286438034" />
-      <entry key="S2" value="3.8496096927399854" />
-      <entry key="S5" value="6.8048005685186785" />
-      <entry key="S10" value="9.110604522847776" />
-      <entry key="S30" value="11.513420297996756" />
-      <entry key="S60" value="12.941584442317469" />
-      <entry key="M2" value="15.702351413531378" />
-      <entry key="M5" value="23.49502597917585" />
-      <entry key="M10" value="36.44390691996808" />
-      <entry key="M15" value="48.63271369367474" />
-      <entry key="M30" value="89.76110987581389" />
-      <entry key="H1" value="166.23984938164415" />
-      <entry key="H2" value="252.5374774910535" />
-      <entry key="H4" value="319.8434145418069" />
-      <entry key="D1" value="394.53182131645406" />
-      <entry key="W1" value="409.44698151314697" />
+      <entry key="MS100" value="1.0000000529791522" />
+      <entry key="MS500" value="1.0357028405771362" />
+      <entry key="S2" value="1.9919006293271058" />
+      <entry key="S5" value="5.464683322825935" />
+      <entry key="S10" value="10.5488928910512" />
+      <entry key="S30" value="18.73766325694724" />
+      <entry key="S60" value="22.59642758537492" />
+      <entry key="M2" value="26.729377899002923" />
+      <entry key="M5" value="35.41523379988252" />
+      <entry key="M10" value="48.67197044058792" />
+      <entry key="M15" value="60.97340512064029" />
+      <entry key="M30" value="102.18814097574214" />
+      <entry key="H1" value="178.72726611789494" />
+      <entry key="H2" value="265.15357486274064" />
+      <entry key="H4" value="332.60168378484235" />
+      <entry key="D1" value="407.48232412510333" />
+      <entry key="W1" value="422.43964774238236" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.805122956582128E-196" />
-      <entry key="S5" value="5.183277589238974E-79" />
-      <entry key="S10" value="8.295638362465252E-40" />
-      <entry key="S30" value="1.5111541150159153E-13" />
-      <entry key="S60" value="6.796174788353581E-7" />
-      <entry key="M2" value="0.0015813488947417538" />
-      <entry key="M5" value="0.17230967490815047" />
-      <entry key="M10" value="0.8391238740540004" />
-      <entry key="M15" value="1.4734458565181616" />
-      <entry key="M30" value="2.918788285150812" />
-      <entry key="H1" value="4.681647394936471" />
-      <entry key="H2" value="6.310990622713243" />
-      <entry key="H4" value="7.4787013337095765" />
-      <entry key="D1" value="8.716726509388014" />
-      <entry key="W1" value="8.958724498382415" />
+      <entry key="S2" value="8.835926358183318E-199" />
+      <entry key="S5" value="6.1730896950269185E-80" />
+      <entry key="S10" value="2.8628518281935333E-40" />
+      <entry key="S30" value="1.0599656171922156E-13" />
+      <entry key="S60" value="5.691884119514654E-7" />
+      <entry key="M2" value="0.0014471830070022828" />
+      <entry key="M5" value="0.16630601801327188" />
+      <entry key="M10" value="0.8243757888058958" />
+      <entry key="M15" value="1.4561304457532829" />
+      <entry key="M30" value="2.901587320875149" />
+      <entry key="H1" value="4.667832099772154" />
+      <entry key="H2" value="6.301672042318482" />
+      <entry key="H4" value="7.473177904143394" />
+      <entry key="D1" value="8.715653215920904" />
+      <entry key="W1" value="8.958566905671617" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9799023895954709" />
-      <entry key="MS500" value="1.6681459958834948" />
-      <entry key="S2" value="3.839786337251456" />
-      <entry key="S5" value="6.798008950222055" />
-      <entry key="S10" value="9.106060965760987" />
-      <entry key="S30" value="11.511470457600954" />
-      <entry key="S60" value="12.940274963430046" />
-      <entry key="M2" value="15.702606258285536" />
-      <entry key="M5" value="23.664385248924944" />
-      <entry key="M10" value="37.278113127941104" />
-      <entry key="M15" value="50.10060778371809" />
-      <entry key="M30" value="92.6735781921243" />
-      <entry key="H1" value="170.9150484401236" />
-      <entry key="H2" value="258.8433022747223" />
-      <entry key="H4" value="327.3187481881746" />
-      <entry key="D1" value="403.2478375268166" />
-      <entry key="W1" value="418.40560022730654" />
+      <entry key="MS100" value="0.9138314983089959" />
+      <entry key="MS500" value="1.017155445047951" />
+      <entry key="S2" value="1.9825206334943795" />
+      <entry key="S5" value="5.453720792928935" />
+      <entry key="S10" value="10.538331421360967" />
+      <entry key="S30" value="18.731580576805865" />
+      <entry key="S60" value="22.5926688491384" />
+      <entry key="M2" value="26.72819510147327" />
+      <entry key="M5" value="35.578104154201654" />
+      <entry key="M10" value="49.491217248276975" />
+      <entry key="M15" value="62.42384971076001" />
+      <entry key="M30" value="105.083345487525" />
+      <entry key="H1" value="183.3886187622057" />
+      <entry key="H2" value="271.4500635935029" />
+      <entry key="H4" value="340.07148393217005" />
+      <entry key="D1" value="416.19726503575936" />
+      <entry key="W1" value="431.39810856656976" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -100,6 +103,7 @@
   &quot;keyToString&quot;: {
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
@@ -171,6 +175,8 @@
       <workItem from="1788990337883" duration="707000" />
       <workItem from="1788991857909" duration="6226000" />
       <workItem from="1789147124777" duration="261000" />
+      <workItem from="1789532060577" duration="125000" />
+      <workItem from="1789575238264" duration="222000" />
     </task>
     <task id="LOCAL-00001" summary="Create Flask app&#10;Import template for Index&#10;Update Banner and first card to Blog site&#10;add gitignore">
       <option name="closed" value="true" />
@@ -244,7 +250,15 @@
       <option name="project" value="LOCAL" />
       <updated>1788997453230</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="removed contact form while investigating bug">
+      <option name="closed" value="true" />
+      <created>1789532169241</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1789532169241</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -257,7 +271,8 @@
     <MESSAGE value="Finish cards for main projects" />
     <MESSAGE value="fix contact information&#10;remove bug for redirect" />
     <MESSAGE value="removed menu option while they do not redirect" />
-    <option name="LAST_COMMIT_MESSAGE" value="removed menu option while they do not redirect" />
+    <MESSAGE value="removed contact form while investigating bug" />
+    <option name="LAST_COMMIT_MESSAGE" value="removed contact form while investigating bug" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/portfolio$main.coverage" NAME="main Coverage Results" MODIFIED="1788997379945" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
